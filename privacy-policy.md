@@ -134,4 +134,4 @@ Corrections to inaccurate data
 For privacy-related questions or removal requests, contact:
 
 Univer Studio Staff
-Discord: (coloque seu @ aqui)
+Gmail:  universtudio21@gmail.com
